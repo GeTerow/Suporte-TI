@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import DashboardPage from './pages/DashboardPage';
 import LoginPage from './pages/LoginPage';
-import SplashScreen from './components/SplashScreen'; // Mantemos o SplashScreen
+import SplashScreen from './components/SplashScreen';
 
 // Componente que decide se mostra o App ou o Login
 const AppRoutes: React.FC = () => {
